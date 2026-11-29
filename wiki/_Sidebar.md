@@ -1,5 +1,6 @@
 ### 📖 UniWelfare
 - [🏠 Trang chủ (Home)](Home.md)
+- [🎮 Cẩm nang Chi tiết (Gameplay)](Gameplay-Guide.md)
 - [⌨️ Lệnh & Quyền hạn](Commands-and-Permissions.md)
 - [⚙️ Cấu hình (Configuration)](Configuration.md)
 - [🔌 Placeholders & Tích hợp](Placeholders-and-Hooks.md)
@@ -24,4 +25,4 @@
 - [UniSpirits](https://github.com/WernKg/UniSpirits/blob/main/wiki/Home.md)
 - [UniStore](https://github.com/WernKg/UniStore/blob/main/wiki/Home.md)
 - [UniAdventurerTags](https://github.com/WernKg/UniAdventurerTags/blob/main/wiki/Home.md)
-- [UniWelfare](https://github.com/WernKg/UniWelfare/blob/main/wiki/Home.md) **(đang xem)**
+- [UniWelfare](Home.md) **(đang xem)**

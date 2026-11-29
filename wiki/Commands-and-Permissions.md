@@ -1,20 +1,12 @@
 # ⌨️ Lệnh & Quyền Hạn — UniTuTien-Welfare
 
-← [Quay lại Trang chủ Wiki](Home.md) | [📚 Cổng Wiki 49 Plugin](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/Plugins-Wiki-Index.md)
+← [Quay lại Trang chủ Wiki](Home.md) | [Cẩm nang Gameplay](Gameplay-Guide.md) | [📚 Cổng Wiki 49 Plugin](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/Plugins-Wiki-Index.md)
 
-
-## Danh Sách Lệnh
-
-| Lệnh | Bí danh (Aliases) | Cú pháp (Usage) | Quyền yêu cầu | Mô tả |
-| :--- | :--- | :--- | :--- | :--- |
-| `/welfare` | `/bongloc`, `/phucloi`, `/diemdanh`, `/uniwelfare`, `/uw` | `/welfare [login\|activity\|spend\|admin]` | — | Mở menu Tiên Môn Phúc Lợi |
-
-## Danh Sách Quyền Hạn (Permissions)
-
-| Permission Node | Mặc định | Mô tả |
-| :--- | :---: | :--- |
-| `uniwelfare.use` | `True` | Sử dụng phúc lợi cơ bản |
-| `uniwelfare.login` | `True` | Sử dụng phúc lợi điểm danh |
-| `uniwelfare.activity` | `True` | Sử dụng phúc lợi hoạt động |
-| `uniwelfare.spend` | `True` | Sử dụng phúc lợi tiêu phí |
-| `uniwelfare.admin` | `op` | Quản trị phúc lợi |
+| Lệnh | Bí danh / Nhánh lệnh | Quyền | Mô tả |
+| :--- | :--- | :--- | :--- |
+| `/welfare` | `/bongloc`, `/phucloi`, `/diemdanh`, `/uniwelfare`, `/uw` | `uniwelfare.use` | Mở Menu Bổng Lộc Tổng Hợp |
+| `/welfare login` | `/welfare dangnhap` | `uniwelfare.use` | Mở Điểm Danh 7 Ngày |
+| `/welfare activity` | `/welfare hoatdong` | `uniwelfare.use` | Mở Chuỗi 14 Ngày |
+| `/welfare quest` | `/welfare nhiemvu` | `uniwelfare.use` | Mở Nhiệm Vụ 14 Ngày |
+| `/welfare spend` | `/welfare tieutien` | `uniwelfare.use` | Mở Mốc Tiêu Phí Xu & Ngọc |
+| `/welfare admin` | — | `uniwelfare.admin` | Quản trị dữ liệu phúc lợi |
